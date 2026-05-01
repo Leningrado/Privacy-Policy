@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Lenin77.xyz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;1,8..60,300&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:        #0e0f13;
+      --surface:   #15161c;
+      --border:    #2a2c38;
+      --accent:    #c8a96e;
+      --accent-dim:#8a6f3f;
+      --text:      #e8e2d5;
+      --muted:     #7a7669;
+      --link:      #c8a96e;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 300;
+      font-size: 17px;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* ── NOISE OVERLAY ── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      background-size: 200px 200px;
+      pointer-events: none;
+      z-index: 0;
+      opacity: 0.5;
+    }
+
+    /* ── HEADER ── */
+    header {
+      position: relative;
+      z-index: 1;
+      border-bottom: 1px solid var(--border);
+      padding: 3rem 2rem 2.5rem;
+      text-align: center;
+      background: linear-gradient(180deg, #1a1b24 0%, transparent 100%);
+    }
+
+    .site-label {
+      font-size: 0.72rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.2;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      margin-top: 0.75rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      letter-spacing: 0.04em;
+    }
+
+    /* ── LAYOUT ── */
+    main {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 4rem 2rem 6rem;
+    }
+
+    /* ── SECTIONS ── */
+    .policy-section {
+      margin-bottom: 3.5rem;
+      padding-bottom: 3.5rem;
+      border-bottom: 1px solid var(--border);
+      opacity: 0;
+      transform: translateY(18px);
+      animation: fadeUp 0.6s ease forwards;
+    }
+
+    .policy-section:last-of-type { border-bottom: none; }
+
+    .policy-section:nth-child(1)  { animation-delay: 0.05s; }
+    .policy-section:nth-child(2)  { animation-delay: 0.12s; }
+    .policy-section:nth-child(3)  { animation-delay: 0.19s; }
+    .policy-section:nth-child(4)  { animation-delay: 0.26s; }
+    .policy-section:nth-child(5)  { animation-delay: 0.33s; }
+    .policy-section:nth-child(6)  { animation-delay: 0.40s; }
+    .policy-section:nth-child(7)  { animation-delay: 0.47s; }
+    .policy-section:nth-child(8)  { animation-delay: 0.54s; }
+    .policy-section:nth-child(9)  { animation-delay: 0.61s; }
+    .policy-section:nth-child(10) { animation-delay: 0.68s; }
+
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-weight: 600;
+      font-size: 1.35rem;
+      color: var(--accent);
+      margin-bottom: 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    h2::before {
+      content: '';
+      display: inline-block;
+      width: 3px;
+      height: 1.1em;
+      background: var(--accent-dim);
+      border-radius: 2px;
+      flex-shrink: 0;
+    }
+
+    p { margin-bottom: 1rem; color: var(--text); }
+    p:last-child { margin-bottom: 0; }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: opacity 0.2s;
+    }
+    a:hover { opacity: 0.7; }
+
+    /* ── FOOTER ── */
+    footer {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 600px) {
+      main { padding: 2.5rem 1.25rem 4rem; }
+      header { padding: 2rem 1.25rem 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="site-label">Lenin77.xyz / Xmotel</span>
+    <h1>Política de Privacidad</h1>
+    <p class="subtitle">Última actualización: 2026</p>
+  </header>
+
+  <main>
+
+    <section class="policy-section">
+      <h2>Quiénes somos</h2>
+      <p>La dirección de nuestro sitio web es: <a href="https://lenin77.xyz/xmotel" target="_blank" rel="noopener">https://lenin77.xyz/xmotel</a>.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Comentarios</h2>
+      <p>Cuando los visitantes dejan comentarios en el sitio, recopilamos los datos que se muestran en el formulario de comentarios, así como la dirección IP del visitante y la cadena del agente de usuario del navegador, con el fin de facilitar la detección de spam.</p>
+      <p>Es posible que se proporcione al servicio Gravatar una cadena anonimizada creada a partir de su dirección de correo electrónico (también llamada hash) para verificar si lo está utilizando. La política de privacidad del servicio Gravatar está disponible en: <a href="https://automattic.com/privacy/" target="_blank" rel="noopener">https://automattic.com/privacy/</a>.</p>
+      <p>Tras la aprobación de su comentario, la imagen de su perfil es visible para el público junto al mismo.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Medios</h2>
+      <p>Si sube imágenes al sitio web, debe evitar hacerlo con datos de ubicación integrados (GPS EXIF). Los visitantes del sitio pueden descargar y extraer cualquier dato de ubicación de las imágenes publicadas.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Cookies</h2>
+      <p>Si deja un comentario en nuestro sitio, puede optar por guardar su nombre, dirección de correo electrónico y sitio web en cookies. Esto es para su comodidad, de manera que no tenga que volver a introducir sus datos cuando deje otro comentario. Estas cookies tendrán una duración de un año.</p>
+      <p>Si visita nuestra página de inicio de sesión, estableceremos una cookie temporal para determinar si su navegador acepta cookies. Esta cookie no contiene datos personales y se descarta al cerrar el navegador.</p>
+      <p>Cuando inicie sesión, también configuraremos varias cookies para guardar su información de inicio de sesión y sus opciones de visualización. Las cookies de inicio de sesión duran dos días y las de opciones de pantalla duran un año. Si selecciona «Recuérdame», su inicio de sesión se mantendrá durante dos semanas. Si cierra sesión, las cookies de inicio de sesión se eliminarán.</p>
+      <p>Si edita o publica un artículo, se guardará una cookie adicional en su navegador. Esta cookie no incluye datos personales e indica simplemente el ID del artículo que acaba de editar. Expira después de 1 día.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Contenido incrustado de otros sitios web</h2>
+      <p>Los artículos de este sitio pueden incluir contenido incrustado (por ejemplo, vídeos, imágenes, artículos, etc.). El contenido incrustado de otros sitios web se comporta exactamente de la misma manera que si el visitante hubiera visitado ese otro sitio.</p>
+      <p>Estos sitios web pueden recopilar datos sobre usted, usar cookies, incrustar rastreo adicional de terceros y supervisar su interacción con ese contenido incrustado, incluyendo el seguimiento de su interacción si tiene una cuenta e inició sesión en ese sitio web.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Con quién compartimos sus datos</h2>
+      <p>Si solicita un restablecimiento de contraseña, su dirección IP se incluirá en el correo electrónico de restablecimiento.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Cuánto tiempo conservamos sus datos</h2>
+      <p>Si deja un comentario, el comentario y sus metadatos se conservan indefinidamente. Esto es para que podamos reconocer y aprobar automáticamente cualquier comentario de seguimiento, en lugar de mantenerlos en una cola de moderación.</p>
+      <p>Para los usuarios que se registren en nuestro sitio web (si los hubiera), también almacenamos la información personal que proporcionan en su perfil de usuario. Todos los usuarios pueden ver, editar o eliminar su información personal en cualquier momento (excepto que no pueden cambiar su nombre de usuario). Los administradores del sitio web también pueden ver y editar esa información.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>Qué derechos tiene sobre sus datos</h2>
+      <p>Si tiene una cuenta en este sitio o ha dejado comentarios, puede solicitar recibir un archivo exportado con los datos personales que poseemos sobre usted, incluidos los datos que nos haya proporcionado. También puede solicitar que eliminemos cualquier dato personal que tengamos sobre usted. Esto no incluye los datos que estamos obligados a conservar con fines administrativos, legales o de seguridad.</p>
+    </section>
+
+    <section class="policy-section">
+      <h2>A dónde se envían sus datos</h2>
+      <p>Los comentarios de los visitantes pueden comprobarse mediante un servicio automático de detección de spam.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    Todos los derechos © 2026 &nbsp;|&nbsp; Funciona gracias a Tema Astra para WordPress
+  </footer>
+
+</body>
+</html>
